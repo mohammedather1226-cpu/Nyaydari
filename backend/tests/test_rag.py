@@ -181,7 +181,43 @@ class TfidfRetrievalTests(unittest.TestCase):
 
     def test_invalid_category_is_rejected(self) -> None:
         with self.assertRaisesRegex(ValueError, "category must be one of"):
-            retrieve_legal_knowledge("complaint", category="cybercrime")
+            retrieve_legal_knowledge("complaint", category="unknown_category")
+
+    def test_family_domestic_violence_and_cybercrime_filters_pass_through(self) -> None:
+        family_record = self.make_record(
+            "synthetic-family-1",
+            "family_domestic_violence",
+            "Synthetic test fixture: domestic violence protection and maintenance.",
+        )
+        cyber_record = self.make_record(
+            "synthetic-cyber-1",
+            "cybercrime",
+            "Synthetic test fixture: online fraud phishing OTP and cyber harassment.",
+        )
+        with patch(
+            "services.rag.load_legal_knowledge",
+            return_value=[family_record, cyber_record, self.consumer_record],
+        ):
+            self.assertEqual(
+                [
+                    record["document_id"]
+                    for record in retrieve_legal_knowledge(
+                        "domestic violence maintenance",
+                        category="family_domestic_violence",
+                    )
+                ],
+                ["synthetic-family-1"],
+            )
+            self.assertEqual(
+                [
+                    record["document_id"]
+                    for record in retrieve_legal_knowledge(
+                        "online fraud phishing OTP",
+                        category="cybercrime",
+                    )
+                ],
+                ["synthetic-cyber-1"],
+            )
 
     def test_consumer_queries_retrieve_the_relevant_act_sections(self) -> None:
         queries = [

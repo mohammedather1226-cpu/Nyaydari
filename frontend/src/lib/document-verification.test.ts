@@ -23,6 +23,20 @@ test("validates a checklist document against its complaint category", () => {
     isSupportedDocumentType("consumer", "Receipt, invoice, or order confirmation"),
     true,
   );
+  assert.equal(
+    isSupportedDocumentType(
+      "family_domestic_violence",
+      "Marriage certificate or family relationship proof",
+    ),
+    true,
+  );
+  assert.equal(
+    isSupportedDocumentType(
+      "cybercrime",
+      "Screenshots of fraudulent messages, websites, or profiles",
+    ),
+    true,
+  );
   assert.equal(isSupportedDocumentType("other", "Rental or lease agreement"), false);
   assert.equal(isSupportedDocumentType("__proto__", "__proto__"), false);
 });
@@ -116,6 +130,46 @@ test("marks empty and very short text as needing review or unreadable conservati
     ).status,
     "needs_review",
   );
+});
+
+test("matches a marriage certificate for family and domestic violence", () => {
+  const result = verifyDocumentType(
+    "family_domestic_violence",
+    "Marriage certificate or family relationship proof",
+    "Certificate of marriage issued by the registrar. Husband and wife date of marriage 10 May. Registration number 9981.",
+  );
+
+  assert.equal(result.status, "matched");
+});
+
+test("matches a threatening message record for family and domestic violence", () => {
+  const result = verifyDocumentType(
+    "family_domestic_violence",
+    "Messages, emails, call logs, or written threats",
+    "WhatsApp message received from spouse: Leave the house or I will hurt you. Threats sent on 12 June.",
+  );
+
+  assert.equal(result.status, "matched");
+});
+
+test("matches an unauthorized transaction record for cybercrime", () => {
+  const result = verifyDocumentType(
+    "cybercrime",
+    "Bank statements or unauthorized transaction records",
+    "Bank statement showing unauthorized debit UPI transfer. Transaction ID 445566. Account number 1234. Amount 15,000.",
+  );
+
+  assert.equal(result.status, "matched");
+});
+
+test("matches a fraudulent message screenshot for cybercrime", () => {
+  const result = verifyDocumentType(
+    "cybercrime",
+    "Screenshots of fraudulent messages, websites, or profiles",
+    "Screenshot of phishing SMS link requesting OTP and KYC update to avoid account block.",
+  );
+
+  assert.equal(result.status, "matched");
 });
 
 test("readiness counts only matched document types and retains the full denominator", () => {

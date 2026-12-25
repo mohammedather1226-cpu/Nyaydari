@@ -120,6 +120,8 @@ const categoryLabels: Record<string, string> = {
   rental_property: "Rental and Property",
   employment: "Employment",
   consumer: "Consumer Rights",
+  family_domestic_violence: "Family and Domestic Violence",
+  cybercrime: "Cybercrime",
 };
 
 const documentReasons: Record<string, string> = {
@@ -135,6 +137,14 @@ const documentReasons: Record<string, string> = {
   "Warranty or service terms": "May help you refer to the product or service information provided.",
   "Written communications with the seller or service provider": "May provide a record of your request and the provider's response.",
   "Photos or records documenting the product or service issue": "May help you keep a record of the issue described.",
+  "Marriage certificate or family relationship proof": "May help confirm the marital or family relationship involved.",
+  "Medical reports, injury records, or hospital bills": "May help document injuries or health impacts if you sought care.",
+  "Messages, emails, call logs, or written threats": "May provide a dated record of abusive or threatening communications.",
+  "Income records, bank statements, or expense receipts": "May help document household expenses and support needs for maintenance.",
+  "Bank statements or unauthorized transaction records": "May help document the disputed transfers, amounts, and transaction IDs.",
+  "Screenshots of fraudulent messages, websites, or profiles": "May preserve details of the scam, fake account, or harassing content.",
+  "Account recovery notices, emails, or device alerts": "May help show unauthorized logins, password resets, or identity misuse.",
+  "Written complaint or acknowledgement from your bank or platform": "May provide a record of when you reported the incident and any response.",
 };
 
 function getCategoryLabel(category: string | null | undefined) {

@@ -6,7 +6,9 @@
     "issuing_authority": "Parliament of India",
     "source_url": "https://indiacode.gov.in/handle/123456789/538576",
     "jurisdiction": "India (Central)",
-    "categories": ["consumer"],
+    "categories": [
+      "consumer"
+    ],
     "citation": "Consumer Protection Act, 2019 (Act No. 35 of 2019), section 2(10)-(11)",
     "section": "2(10)-(11)",
     "effective_from": "2020-07-20",
@@ -23,7 +25,9 @@
     "issuing_authority": "Parliament of India",
     "source_url": "https://indiacode.gov.in/handle/123456789/538611",
     "jurisdiction": "India (Central)",
-    "categories": ["consumer"],
+    "categories": [
+      "consumer"
+    ],
     "citation": "Consumer Protection Act, 2019 (Act No. 35 of 2019), section 35",
     "section": "35",
     "effective_from": "2020-07-20",
@@ -40,7 +44,9 @@
     "issuing_authority": "Parliament of India",
     "source_url": "https://indiacode.gov.in/handle/123456789/538612",
     "jurisdiction": "India (Central)",
-    "categories": ["consumer"],
+    "categories": [
+      "consumer"
+    ],
     "citation": "Consumer Protection Act, 2019 (Act No. 35 of 2019), section 36",
     "section": "36",
     "effective_from": "2020-07-20",
@@ -57,7 +63,9 @@
     "issuing_authority": "Parliament of India",
     "source_url": "https://indiacode.gov.in/handle/123456789/538615",
     "jurisdiction": "India (Central)",
-    "categories": ["consumer"],
+    "categories": [
+      "consumer"
+    ],
     "citation": "Consumer Protection Act, 2019 (Act No. 35 of 2019), section 39",
     "section": "39",
     "effective_from": "2020-07-20",
@@ -74,7 +82,9 @@
     "issuing_authority": "Parliament of India",
     "source_url": "https://indiacode.gov.in/handle/123456789/538644",
     "jurisdiction": "India (Central)",
-    "categories": ["consumer"],
+    "categories": [
+      "consumer"
+    ],
     "citation": "Consumer Protection Act, 2019 (Act No. 35 of 2019), section 69",
     "section": "69",
     "effective_from": "2020-07-20",
@@ -83,5 +93,176 @@
     "text": "(1) The District Commission, the State Commission or the National Commission shall not admit a complaint unless it is filed within two years from the date on which the cause of action has arisen.\n\n(2) Notwithstanding anything contained in sub-section (1), a complaint may be entertained after the period specified in sub-section (1), if the complainant satisfies the District Commission, the State Commission or the National Commission, as the case may be, that he had sufficient cause for not filing the complaint within such period:\n\nProvided that no such complaint shall be entertained unless the District Commission or the State Commission or the National Commission, as the case may be, records its reasons for condoning such delay.",
     "retrieved_at": "2026-12-21",
     "version": "India Code text as on 2026-09-01; commenced 2020-07-20 under S.O. 2351(E) dated 2020-07-15"
+  },
+  {
+    "document_id": "pwdva-2005-section-3-definition",
+    "title": "The Protection of Women from Domestic Violence Act, 2005 — Definition of domestic violence",
+    "document_type": "act_section",
+    "issuing_authority": "Parliament of India",
+    "source_url": "https://indiankanoon.org/doc/406908/",
+    "jurisdiction": "India (Central)",
+    "categories": [
+      "family_domestic_violence"
+    ],
+    "citation": "Protection of Women from Domestic Violence Act, 2005 (Act No. 43 of 2005), section 3",
+    "section": "3",
+    "effective_from": "2006-10-26",
+    "effective_to": null,
+    "language": "en",
+    "text": "For the purposes of this Act, any act, omission or commission or conduct of the respondent shall constitute domestic violence in case it--\n\n(a) harms or injures or endangers the health, safety, life, limb or well-being, whether mental or physical, of the aggrieved person or tends to do so and includes causing physical abuse, sexual abuse, verbal and emotional abuse and economic abuse; or\n\n(b) harasses, harms, injures or endangers the aggrieved person with a view to coerce her or any other person related to her to meet any unlawful demand for any dowry or other property or valuable security; or\n\n(c) has the effect of threatening the aggrieved person or any person related to her by any conduct mentioned in clause (a) or clause (b); or\n\n(d) otherwise injures or causes harm, whether physical or mental, to the aggrieved person.\n\nExplanation I.--For the purposes of this section,--\n\n(i) \"physical abuse\" means any act or conduct which is of such a nature as to cause bodily pain, harm, or danger to life, limb, or health or impair the health or development of the aggrieved person and includes assault, criminal intimidation and criminal force;\n\n(ii) \"sexual abuse\" includes any conduct of a sexual nature that abuses, humiliates, degrades or otherwise violates the dignity of woman;\n\n(iii) \"verbal and emotional abuse\" includes--\n\n(a) insults, ridicule, humiliation, name calling and insults or ridicule specially with regard to not having a child or a male child; and\n\n(b) repeated threats to cause physical pain to any person in whom the aggrieved person is interested.\n\n(iv) \"economic abuse\" includes--\n\n(a) deprivation of all or any economic or financial resources to which the aggrieved person is entitled under any law or custom whether payable under an order of a Court or otherwise or which the aggrieved person requires out of necessity including, but not limited to, household necessities for the aggrieved person and her children, if any, stridhan, property, jointly or separately owned by the aggrieved person, payment of rental related to the shared household and maintenance;\n\n(b) disposal of household effects, any alienation of assets whether movable or immovable, valuables, shares, securities, bonds and the like or other property in which the aggrieved person has an interest or is entitled to use by virtue of the domestic relationship or which may be reasonably required by the aggrieved person or her children or her stridhan or any other property jointly or separately held by the aggrieved person; and\n\n(c) prohibition or restriction to continued access to resources or facilities which the aggrieved person is entitled to use or enjoy by virtue of the domestic relationship including access to the shared household.\n\nExplanation II.--For the purpose of determining whether any act, omission, commission or conduct of the respondent constitutes \"domestic violence\" under this section, the overall facts and circumstances of the case shall be taken into consideration.",
+    "retrieved_at": "2026-12-25",
+    "version": "Enacted Act No. 43 of 2005; commenced 2006-10-26 under S.O. 1776(E) dated 2006-10-17; text retrieved via Indian Kanoon"
+  },
+  {
+    "document_id": "pwdva-2005-section-12-application",
+    "title": "The Protection of Women from Domestic Violence Act, 2005 — Application to Magistrate",
+    "document_type": "act_section",
+    "issuing_authority": "Parliament of India",
+    "source_url": "https://indiankanoon.org/doc/1373165/",
+    "jurisdiction": "India (Central)",
+    "categories": [
+      "family_domestic_violence"
+    ],
+    "citation": "Protection of Women from Domestic Violence Act, 2005 (Act No. 43 of 2005), section 12",
+    "section": "12",
+    "effective_from": "2006-10-26",
+    "effective_to": null,
+    "language": "en",
+    "text": "(1) An aggrieved person or a Protection Officer or any other person on behalf of the aggrieved person may present an application to the Magistrate seeking one or more reliefs under this Act:\n\nProvided that before passing any order on such application, the Magistrate shall take into consideration any domestic incident report received by him from the Protection Officer or the service provider.\n\n(2) The relief sought for under sub-section (1) may include a relief for issuance of an order for payment of compensation or damages without prejudice to the right of such person to institute a suit for compensation or damages for the injuries caused by the acts of domestic violence committed by the respondent:\n\nProvided that where a decree for any amount as compensation or damages has been passed by any Court in favour of the aggrieved person, the amount, if any, paid or payable in pursuance of the order made by the Magistrate under this Act shall be set off against the amount payable under such decree and the decree shall, notwithstanding anything contained in the Code of Civil Procedure, 1908 (5 of 1908), or any other law for the time being in force, be executable for the balance amount, if any, left after such set off.\n\n(3) Every application under sub-section (1) shall be in such form and contain such particulars as may be prescribed or as nearly as possible thereto.\n\n(4) The Magistrate shall fix the first date of hearing, which shall not ordinarily be beyond three days from the date of receipt of the application by the Court.\n\n(5) The Magistrate shall endeavour to dispose of every application made under sub-section (1) within a period of sixty days from the date of its first hearing.",
+    "retrieved_at": "2026-12-25",
+    "version": "Enacted Act No. 43 of 2005; commenced 2006-10-26 under S.O. 1776(E) dated 2006-10-17; text retrieved via Indian Kanoon"
+  },
+  {
+    "document_id": "pwdva-2005-section-18-protection-orders",
+    "title": "The Protection of Women from Domestic Violence Act, 2005 — Protection orders",
+    "document_type": "act_section",
+    "issuing_authority": "Parliament of India",
+    "source_url": "https://indiankanoon.org/doc/1860699/",
+    "jurisdiction": "India (Central)",
+    "categories": [
+      "family_domestic_violence"
+    ],
+    "citation": "Protection of Women from Domestic Violence Act, 2005 (Act No. 43 of 2005), section 18",
+    "section": "18",
+    "effective_from": "2006-10-26",
+    "effective_to": null,
+    "language": "en",
+    "text": "The Magistrate may, after giving the aggrieved person and the respondent an opportunity of being heard and on being prima facie satisfied that domestic violence has taken place or is likely to take place, pass a protection order in favour of the aggrieved person and prohibit the respondent from--\n\n(a) committing any act of domestic violence;\n\n(b) aiding or abetting in the commission of acts of domestic violence;\n\n(c) entering the place of employment of the aggrieved person or, if the person aggrieved is a child, its school or any other place frequented by the aggrieved person;\n\n(d) attempting to communicate in any form, whatsoever, with the aggrieved person, including personal, oral or written or electronic or telephonic contact;\n\n(e) alienating any assets, operating bank lockers or bank accounts used or held or enjoyed by both the parties, jointly by the aggrieved person and the respondent or singly by the respondent, including her stridhan or any other property held either jointly by the parties or separately by them without the leave of the Magistrate;\n\n(f) causing violence to the dependants, other relatives or any person who give the aggrieved person assistance from domestic violence;\n\n(g) committing any other act as specified in the protection order.",
+    "retrieved_at": "2026-12-25",
+    "version": "Enacted Act No. 43 of 2005; commenced 2006-10-26 under S.O. 1776(E) dated 2006-10-17; text retrieved via Indian Kanoon"
+  },
+  {
+    "document_id": "pwdva-2005-section-20-monetary-reliefs",
+    "title": "The Protection of Women from Domestic Violence Act, 2005 — Monetary reliefs",
+    "document_type": "act_section",
+    "issuing_authority": "Parliament of India",
+    "source_url": "https://indiankanoon.org/doc/485875/",
+    "jurisdiction": "India (Central)",
+    "categories": [
+      "family_domestic_violence"
+    ],
+    "citation": "Protection of Women from Domestic Violence Act, 2005 (Act No. 43 of 2005), section 20",
+    "section": "20",
+    "effective_from": "2006-10-26",
+    "effective_to": null,
+    "language": "en",
+    "text": "(1) While disposing of an application under sub-section (1) of section 12, the Magistrate may direct the respondent to pay monetary relief to meet the expenses incurred and losses suffered by the aggrieved person and any child of the aggrieved person as a result of the domestic violence and such relief may include, but not limited to,--\n\n(a) the loss of earnings;\n\n(b) the medical expenses;\n\n(c) the loss caused due to the destruction, damage or removal of any property from the control of the aggrieved person; and\n\n(d) the maintenance for the aggrieved person as well as her children, if any, including an order under or in addition to an order of maintenance under section 125 of the Code of Criminal Procedure, 1973 (2 of 1974) or any other law for the time being in force.\n\n(2) The monetary relief granted under this section shall be adequate, fair and reasonable and consistent with the standard of living to which the aggrieved person is accustomed.\n\n(3) The Magistrate shall have the power to order an appropriate lump sum payment or monthly payments of maintenance, as the nature and circumstances of the case may require.\n\n(4) The Magistrate shall send a copy of the order for monetary relief made under sub-section (1) to the parties to the application and to the in charge of the police station within the local limits of whose jurisdiction the respondent resides.\n\n(5) The respondent shall pay the monetary relief granted to the aggrieved person within the period specified in the order under sub-section (1).\n\n(6) Upon the failure on the part of the respondent to make payment in terms of the order under sub-section (1), the Magistrate may direct the employer or a debtor of the respondent, to directly pay to the aggrieved person or to deposit with the Court a portion of the wages or salaries or debt due to or accrued to the credit of the respondent, which amount may be adjusted towards the monetary relief payable by the respondent.",
+    "retrieved_at": "2026-12-25",
+    "version": "Enacted Act No. 43 of 2005; commenced 2006-10-26 under S.O. 1776(E) dated 2006-10-17; text retrieved via Indian Kanoon"
+  },
+  {
+    "document_id": "bnss-2023-section-144-maintenance",
+    "title": "The Bharatiya Nagarik Suraksha Sanhita, 2023 — Order for maintenance of wives, children and parents",
+    "document_type": "act_section",
+    "issuing_authority": "Parliament of India",
+    "source_url": "https://indiankanoon.org/doc/82660350/",
+    "jurisdiction": "India (Central)",
+    "categories": [
+      "family_domestic_violence"
+    ],
+    "citation": "Bharatiya Nagarik Suraksha Sanhita, 2023 (Act No. 46 of 2023), section 144",
+    "section": "144",
+    "effective_from": "2024-07-01",
+    "effective_to": null,
+    "language": "en",
+    "text": "(1) If any person having sufficient means neglects or refuses to maintain--\n\n(a) his wife, unable to maintain herself; or\n\n(b) his legitimate or illegitimate child, whether married or not, unable to maintain itself; or\n\n(c) his legitimate or illegitimate child (not being a married daughter) who has attained majority, where such child is, by reason of any physical or mental abnormality or injury unable to maintain itself; or\n\n(d) his father or mother, unable to maintain himself or herself,\n\na Magistrate of the first class may, upon proof of such neglect or refusal, order such person to make a monthly allowance for the maintenance of his wife or such child, father or mother, at such monthly rate as such Magistrate thinks fit and to pay the same to such person as the Magistrate may from time to time direct:\n\nProvided that the Magistrate may order the father of a female child referred to in clause (b) to make such allowance, until she attains her majority, if the Magistrate is satisfied that the husband of such female child, if married, is not possessed of sufficient means:\n\nProvided further that the Magistrate may, during the pendency of the proceeding regarding monthly allowance for the maintenance under this sub-section, order such person to make a monthly allowance for the interim maintenance of his wife or such child, father or mother, and the expenses of such proceeding which the Magistrate considers reasonable, and to pay the same to such person as the Magistrate may from time to time direct:\n\nProvided also that an application for the monthly allowance for the interim maintenance and expenses of proceeding under the second proviso shall, as far as possible, be disposed of within sixty days from the date of the service of notice of the application to such person.\n\nExplanation.--For the purposes of this Chapter, \"wife\" includes a woman who has been divorced by, or has obtained a divorce from, her husband and has not remarried.\n\n(2) Any such allowance for the maintenance or interim maintenance and expenses of proceeding shall be payable from the date of the order, or, if so ordered, from the date of the application for maintenance or interim maintenance and expenses of proceeding, as the case may be.\n\n(3) If any person so ordered fails without sufficient cause to comply with the order, any such Magistrate may, for every breach of the order, issue a warrant for levying the amount due in the manner provided for levying fines, and may sentence such person, for the whole or any part of each month's allowance for the maintenance or the interim maintenance and expenses of proceeding, as the case may be, remaining unpaid after the execution of the warrant, to imprisonment for a term which may extend to one month or until payment if sooner made:\n\nProvided that no warrant shall be issued for the recovery of any amount due under this section unless application be made to the Court to levy such amount within a period of one year from the date on which it became due:\n\nProvided further that if such person offers to maintain his wife on condition of her living with him, and she refuses to live with him, such Magistrate may consider any grounds of refusal stated by her, and may make an order under this section notwithstanding such offer, if he is satisfied that there is just ground for so doing.\n\nExplanation.--If a husband has contracted marriage with another woman or keeps a mistress, it shall be considered to be just ground for his wife's refusal to live with him.\n\n(4) No wife shall be entitled to receive an allowance for the maintenance or the interim maintenance and expenses of proceeding, from her husband under this section if she is living in adultery, or if, without any sufficient reason, she refuses to live with her husband, or if they are living separately by mutual consent.\n\n(5) On proof that any wife in whose favour an order has been made under this section is living in adultery, or that without sufficient reason she refuses to live with her husband, or that they are living separately by mutual consent, the Magistrate shall cancel the order.",
+    "retrieved_at": "2026-12-25",
+    "version": "Enacted Act No. 46 of 2023; commenced 2024-07-01 (replaces section 125, CrPC 1973); text retrieved via Indian Kanoon"
+  },
+  {
+    "document_id": "it-act-2000-section-66-computer-offences",
+    "title": "The Information Technology Act, 2000 — Computer related offences",
+    "document_type": "act_section",
+    "issuing_authority": "Parliament of India",
+    "source_url": "https://indiankanoon.org/doc/326206/",
+    "jurisdiction": "India (Central)",
+    "categories": [
+      "cybercrime"
+    ],
+    "citation": "Information Technology Act, 2000 (Act No. 21 of 2000), section 66",
+    "section": "66",
+    "effective_from": "2009-10-27",
+    "effective_to": null,
+    "language": "en",
+    "text": "If any person, dishonestly or fraudulently, does any act referred to in section 43, he shall be punishable with imprisonment for a term which may extend to three years or with fine which may extend to five lakh rupees or with both.\n\nExplanation.--For the purposes of this section,--\n\n(a) the word \"dishonestly\" shall have the meaning assigned to it in section 24 of the Indian Penal Code (45 of 1860);\n\n(b) the word \"fraudulently\" shall have the meaning assigned to it in section 25 of the Indian Penal Code (45 of 1860).",
+    "retrieved_at": "2026-12-25",
+    "version": "As substituted by the Information Technology (Amendment) Act, 2008 (Act No. 10 of 2009), effective 2009-10-27; text retrieved via Indian Kanoon"
+  },
+  {
+    "document_id": "it-act-2000-section-66c-identity-theft",
+    "title": "The Information Technology Act, 2000 — Punishment for identity theft",
+    "document_type": "act_section",
+    "issuing_authority": "Parliament of India",
+    "source_url": "https://indiankanoon.org/doc/118912881/",
+    "jurisdiction": "India (Central)",
+    "categories": [
+      "cybercrime"
+    ],
+    "citation": "Information Technology Act, 2000 (Act No. 21 of 2000), section 66C",
+    "section": "66C",
+    "effective_from": "2009-10-27",
+    "effective_to": null,
+    "language": "en",
+    "text": "Whoever, fraudulently or dishonestly make use of the electronic signature, password or any other unique identification feature of any other person, shall be punished with imprisonment of either description for a term which may extend to three years and shall also be liable to fine which may extend to rupees one lakh.",
+    "retrieved_at": "2026-12-25",
+    "version": "Inserted by the Information Technology (Amendment) Act, 2008 (Act No. 10 of 2009), effective 2009-10-27; text retrieved via Indian Kanoon"
+  },
+  {
+    "document_id": "it-act-2000-section-66d-cheating-personation",
+    "title": "The Information Technology Act, 2000 — Punishment for cheating by personation by using computer resource",
+    "document_type": "act_section",
+    "issuing_authority": "Parliament of India",
+    "source_url": "https://indiankanoon.org/doc/121790054/",
+    "jurisdiction": "India (Central)",
+    "categories": [
+      "cybercrime"
+    ],
+    "citation": "Information Technology Act, 2000 (Act No. 21 of 2000), section 66D",
+    "section": "66D",
+    "effective_from": "2009-10-27",
+    "effective_to": null,
+    "language": "en",
+    "text": "Whoever, by means of any communication device or computer resource cheats by personating, shall be punished with imprisonment of either description for a term which may extend to three years and shall also be liable to fine which may extend to one lakh rupees.",
+    "retrieved_at": "2026-12-25",
+    "version": "Inserted by the Information Technology (Amendment) Act, 2008 (Act No. 10 of 2009), effective 2009-10-27; text retrieved via Indian Kanoon"
+  },
+  {
+    "document_id": "bns-2023-section-78-stalking",
+    "title": "The Bharatiya Nyaya Sanhita, 2023 — Stalking",
+    "document_type": "act_section",
+    "issuing_authority": "Parliament of India",
+    "source_url": "https://devgan.in/bns/section/78/",
+    "jurisdiction": "India (Central)",
+    "categories": [
+      "cybercrime"
+    ],
+    "citation": "Bharatiya Nyaya Sanhita, 2023 (Act No. 45 of 2023), section 78",
+    "section": "78",
+    "effective_from": "2024-07-01",
+    "effective_to": null,
+    "language": "en",
+    "text": "(1) Any man who--\n\n(i) follows a woman and contacts, or attempts to contact such woman to foster personal interaction repeatedly despite a clear indication of disinterest by such woman; or\n\n(ii) monitors the use by a woman of the internet, e-mail or any other form of electronic communication,\n\ncommits the offence of stalking:\n\nProvided that such conduct shall not amount to stalking if the man who pursued it proves that--\n\n(i) it was pursued for the purpose of preventing or detecting crime and the man accused of stalking had been entrusted with the responsibility of prevention and detection of crime by the State; or\n\n(ii) it was pursued under any law or to comply with any condition or requirement imposed by any person under any law; or\n\n(iii) in the particular circumstances such conduct was reasonable and justified.\n\n(2) Whoever commits the offence of stalking shall be punished on first conviction with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine; and be punished on a second or subsequent conviction, with imprisonment of either description for a term which may extend to five years, and shall also be liable to fine.",
+    "retrieved_at": "2026-12-25",
+    "version": "Enacted Act No. 45 of 2023; commenced 2024-07-01 (corresponds to section 354D, IPC 1860); text retrieved via devgan.in"
   }
 ]

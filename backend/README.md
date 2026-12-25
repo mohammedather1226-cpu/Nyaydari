@@ -130,13 +130,14 @@ transmitted to the configured inference host.
 ## Complaint classifier (baseline ML)
 
 The standalone classifier uses scikit-learn TF-IDF unigram/bigram features and logistic
-regression to predict `employment`, `rental_property`, or `consumer`. It is not an LLM,
+regression to predict `employment`, `rental_property`, `consumer`,
+`family_domestic_violence`, or `cybercrime`. It is not an LLM,
 does not provide legal advice, and is used by the `/analyze` API route.
 
-`data/legal_complaints.csv` contains **synthetic** examples across the three supported
+`data/legal_complaints.csv` contains **synthetic** examples across the five supported
 categories. They are created only for model development and do not describe real people,
-legal outcomes, or legal provisions. The current dataset has 152 examples (51 employment,
-51 rental/property, and 50 consumer). These examples are small and synthetic; they do not
+legal outcomes, or legal provisions. The current dataset has 252 examples (51 employment,
+51 rental/property, 50 consumer, 50 family/domestic violence, and 50 cybercrime). These examples are small and synthetic; they do not
 represent the language or diversity of real complaints.
 
 From the `backend` directory, install the declared dependencies and train/evaluate:
