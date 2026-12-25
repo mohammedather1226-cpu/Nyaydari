@@ -24,7 +24,13 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 DATASET_PATH = PROJECT_ROOT / "data" / "legal_complaints.csv"
 MODEL_PATH = PROJECT_ROOT / "models" / "issue_classifier.joblib"
 REPORT_PATH = PROJECT_ROOT / "reports" / "classifier_evaluation.json"
-CATEGORIES = ("employment", "rental_property", "consumer")
+CATEGORIES = (
+    "employment",
+    "rental_property",
+    "consumer",
+    "family_domestic_violence",
+    "cybercrime",
+)
 RANDOM_STATE = 42
 UNCERTAINTY_TARGET_PRECISION = 0.95
 UNCERTAINTY_CV_FOLDS = 5

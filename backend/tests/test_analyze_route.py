@@ -148,6 +148,8 @@ class AnalyzeRouteTests(unittest.TestCase):
             "employment": "Employment agreement or offer letter",
             "rental_property": "Rental or lease agreement",
             "consumer": "Receipt, invoice, or order confirmation",
+            "family_domestic_violence": "Marriage certificate or family relationship proof",
+            "cybercrime": "Bank statements or unauthorized transaction records",
         }
         for category, first_document in expected_first_document.items():
             with self.subTest(category=category):
@@ -391,6 +393,16 @@ class AnalyzeApiRegressionTests(unittest.TestCase):
             "The seller has not refunded my money after I returned the defective item.",
             "consumer",
             "Receipt, invoice, or order confirmation",
+        ),
+        (
+            "My spouse physically abused me at home and refuses to pay monthly maintenance.",
+            "family_domestic_violence",
+            "Marriage certificate or family relationship proof",
+        ),
+        (
+            "I clicked a phishing link and scammers stole money from my bank account via OTP.",
+            "cybercrime",
+            "Bank statements or unauthorized transaction records",
         ),
     )
 

@@ -151,3 +151,103 @@ complaint_text,category
 "The warranty card was missing from a newly purchased item, and the seller has not replied to my request for it.",consumer
 "I ordered a specific fabric colour from a catalogue, but the delivered item is a different shade and cannot be exchanged.",consumer
 "The bank's payment page showed a failed order, but my account was charged and the merchant says no payment arrived.",consumer
+"My spouse physically assaulted me during an argument at home and threatened to hurt me again if I told anyone.",family_domestic_violence
+"I have been facing constant verbal abuse and humiliation from my husband and his parents inside our shared house.",family_domestic_violence
+"My partner locked me out of our marital home at night and refuses to let me collect my clothes and essentials.",family_domestic_violence
+"My husband controls all household money, took away my phone, and does not allow me to leave the house alone.",family_domestic_violence
+"I am being pressured by my in-laws for extra dowry money and threatened with separation if my family refuses.",family_domestic_violence
+"My spouse smashed household items during a fight and frightened our children with violent threats.",family_domestic_violence
+"After I spoke up about domestic violence at home, my husband stopped me from visiting my parents or friends.",family_domestic_violence
+"I suffered bruises after my partner pushed me down the stairs and I am afraid to stay in the house.",family_domestic_violence
+"My in-laws repeatedly verbally threaten me and blame me whenever I ask for safety and respect in the home.",family_domestic_violence
+"My husband throws me out of the bedroom whenever I disagree with him and threatens to throw me out of the house.",family_domestic_violence
+"I have been experiencing emotional abuse and intimidation from my spouse ever since we got married.",family_domestic_violence
+"My partner took away my debit card and salary and threatens physical harm if I question him.",family_domestic_violence
+"My brother-in-law and husband constantly harass me at home over household chores and demand money from my parents.",family_domestic_violence
+"I fled my home with my child after an incident of domestic violence and need information on seeking protection.",family_domestic_violence
+"My spouse follows me to work, yells at me in public, and threatens to harm me if I file a complaint.",family_domestic_violence
+"My husband forbids me from working or studying and uses threats to force me to obey his family.",family_domestic_violence
+"After repeated episodes of domestic abuse, I moved to a relative's house because I did not feel safe returning.",family_domestic_violence
+"My partner destroyed my personal phone so I could not call for help during an abusive argument.",family_domestic_violence
+"My estranged husband has not paid monthly maintenance for me and our two children for the past four months.",family_domestic_violence
+"I have been living separately from my spouse and he refuses to contribute toward our child's school fees and medical care.",family_domestic_violence
+"My spouse agreed to pay interim maintenance during our separation but stopped sending money without explanation.",family_domestic_violence
+"My children and I have no financial support because my husband left the household and blocked our numbers.",family_domestic_violence
+"My adult children refuse to contribute anything toward my basic living expenses and medicines in my old age.",family_domestic_violence
+"My ex-husband claims he has no income to avoid paying court-ordered maintenance, even though he still runs a business.",family_domestic_violence
+"I gave up my job to take care of our family, and now my spouse refuses to pay for groceries or household needs.",family_domestic_violence
+"My husband reduced the child support payment by half this month and refuses to discuss the remaining amount.",family_domestic_violence
+"I am seeking monthly maintenance from my spouse after moving out due to ongoing conflict in our marriage.",family_domestic_violence
+"My spouse has been delaying spousal maintenance payments for months despite earning a regular income.",family_domestic_violence
+"My father stopped paying for my younger sibling's education and basic upkeep after separating from my mother.",family_domestic_violence
+"My partner promised financial support for our newborn child but has stopped sending funds since the baby arrived.",family_domestic_violence
+"My spouse refuses to cover emergency hospital bills for our dependent child despite having the means to pay.",family_domestic_violence
+"I am an elderly parent asking for regular maintenance from my sons who do not support me financially.",family_domestic_violence
+"My ex-spouse missed several consecutive maintenance installments and ignores messages requesting payment.",family_domestic_violence
+"My husband moved out of the family home and refuses to pay household expenses for the children still living with me.",family_domestic_violence
+"My spouse will not let me spend weekends with our child even though we had discussed a shared visitation schedule.",family_domestic_violence
+"My husband and I are separating and we strongly disagree over who should have primary custody of our daughter.",family_domestic_violence
+"My in-laws refuse to return my jewelry and wedding gifts after I moved out following a marital dispute.",family_domestic_violence
+"My siblings are trying to exclude me from my share of the family's inherited ancestral property after our parents passed away.",family_domestic_violence
+"My spouse withdrew money from our joint family bank account without telling me during our separation.",family_domestic_violence
+"We are going through a divorce dispute and my spouse refuses to share copies of our marriage and family documents.",family_domestic_violence
+"My parents-in-law keep calling my workplace to pressure me into dropping our family dispute.",family_domestic_violence
+"My relative occupied our shared ancestral house and refuses to let the rest of the family discuss dividing the property.",family_domestic_violence
+"My ex-spouse took our child out of town without informing me and will not tell me when they will return.",family_domestic_violence
+"I am involved in a family property dispute with my cousins over land left behind by our grandfather.",family_domestic_violence
+"My husband refuses to return my passport and personal educational certificates after we decided to live apart.",family_domestic_violence
+"Ongoing arguments with my extended family over inheritance shares have escalated into constant verbal conflicts.",family_domestic_violence
+"My spouse and I disagree on moving our child to a new city and changing schools during our custody dispute.",family_domestic_violence
+"After my divorce, my former in-laws continue to harass my parents and demand items from the wedding.",family_domestic_violence
+"My brother sold part of our undivided family land without the consent of the other legal heirs.",family_domestic_violence
+"My husband filed a separation notice while withholding access to our shared household belongings and savings records.",family_domestic_violence
+"I clicked a link in an SMS claiming to be my bank and scammers drained money from my account using an OTP.",cybercrime
+"Someone posing as a customer care agent tricked me into scanning a QR code and stole money via UPI.",cybercrime
+"I paid an advance fee for a work-from-home job advertised online, and the recruiters disappeared after taking the money.",cybercrime
+"A fraudulent investment group on a messaging app promised guaranteed profits and blocked me after I transferred my savings.",cybercrime
+"I received a phone call about updating my bank KYC details and money was deducted immediately after I shared a code.",cybercrime
+"A scammer pretended to be my relative in an emergency on chat and asked me to transfer money to an unknown UPI ID.",cybercrime
+"An online loan app charged fake processing fees and vanished without disbursing any loan amount.",cybercrime
+"Someone sent a fake payment screenshot on a classifieds site and tricked me into losing money on a transfer.",cybercrime
+"I entered my card details on a cloned bank website from an email phishing link and unauthorized charges appeared.",cybercrime
+"A caller claiming to be a government officer threatened arrest unless I transferred money to a verification account.",cybercrime
+"I was lured into a fake part-time task scam online where my deposits were frozen until I paid more money.",cybercrime
+"Unauthorized international transactions were carried out on my debit card after a suspicious online payment prompt.",cybercrime
+"A fake lottery message asked me to pay taxes upfront to claim a prize and then stopped responding.",cybercrime
+"Scammers used remote access software on my phone during a fake tech support call and emptied my digital wallet.",cybercrime
+"I transferred money for an advertised cryptocurrency trade on a social media channel and the platform turned out to be fake.",cybercrime
+"Someone posed as a courier official over the phone and tricked me into transferring money for a fake customs clearance.",cybercrime
+"I was defrauded by a bogus charity link circulated on social media during a fundraising drive.",cybercrime
+"A phishing email resembling my utility provider stole my net banking credentials and transferred funds out.",cybercrime
+"Someone used my stolen PAN and Aadhaar details to take out an instant personal loan in my name without my knowledge.",cybercrime
+"A fake social media profile is using my real name, photographs, and personal bio to message my friends for money.",cybercrime
+"My mobile number stopped working unexpectedly and I discovered someone obtained a duplicate SIM card to access my accounts.",cybercrime
+"An unknown person opened a credit card using my leaked identity documents and ran up large unauthorized bills.",cybercrime
+"My email account was hacked, the recovery phone number was changed, and I am locked out of my personal accounts.",cybercrime
+"Someone impersonated me by creating a fake messaging account with my photo and asked my coworkers for urgent cash.",cybercrime
+"I noticed unfamiliar logins from another city on my social media account and the hacker changed my password.",cybercrime
+"A fraudster misused copies of my identity proof submitted earlier to register mobile numbers under my name.",cybercrime
+"My bank alerts show new digital wallet accounts linked to my identity details that I never authorized.",cybercrime
+"A scammer cloned my online business profile and identity details to deceive clients into paying their bank account.",cybercrime
+"Someone compromised my cloud storage account and accessed private identity scans and personal documents.",cybercrime
+"I received a tax notice for an account linked to my identity number that I never opened or authorized.",cybercrime
+"An unauthorized person changed the contact email on my online banking profile and tried to reset my credentials.",cybercrime
+"Someone stole my personal details from a data leak and submitted fake financial applications in my name.",cybercrime
+"A stranger created a dating profile using my photographs and personal information without my permission.",cybercrime
+"My professional networking profile was hijacked and is now sending phishing links to my contacts.",cybercrime
+"An anonymous account keeps sending me abusive and threatening direct messages online every single day.",cybercrime
+"Someone edited and morphed my private photographs and threatened to share them with my family unless I pay money.",cybercrime
+"My ex-partner posted my personal phone number and home address online so strangers would harass me.",cybercrime
+"I am being stalked across multiple social media platforms by a person who makes new accounts whenever I block them.",cybercrime
+"A stranger is blackmailing me over a recorded video call and demanding money not to send it to my contacts.",cybercrime
+"Someone shared intimate photos of me on a public messaging group without my consent.",cybercrime
+"Anonymous users are flooding my social media comments with vulgar insults, slurs, and threats of violence.",cybercrime
+"A coworker created fake anonymous accounts to spread false rumors and harass me online after work hours.",cybercrime
+"Someone published fabricated defamatory posts accusing me of wrongdoing and tagged my employer online.",cybercrime
+"I receive repeated threatening emails and cyberbullying messages from spoofed accounts trying to intimidate me.",cybercrime
+"A stranger recorded me without consent and is threatening to upload the video online unless I comply with their demands.",cybercrime
+"My phone number was leaked on a public forum with misleading captions, leading to constant harassing calls and texts.",cybercrime
+"Someone keeps impersonating me in group chats to post offensive remarks and damage my reputation.",cybercrime
+"I am facing persistent online harassment where an account monitors my location posts and messages threats.",cybercrime
+"A group of anonymous profiles started a coordinated campaign sending abusive messages and fake reports against my page.",cybercrime
+"Someone sent explicit unwanted messages and threatened to hack my accounts when I refused to reply.",cybercrime

@@ -43,6 +43,18 @@ DOCUMENT_RECOMMENDATIONS = {
         "Written communications with the seller or service provider",
         "Photos or records documenting the product or service issue",
     ],
+    "family_domestic_violence": [
+        "Marriage certificate or family relationship proof",
+        "Medical reports, injury records, or hospital bills",
+        "Messages, emails, call logs, or written threats",
+        "Income records, bank statements, or expense receipts",
+    ],
+    "cybercrime": [
+        "Bank statements or unauthorized transaction records",
+        "Screenshots of fraudulent messages, websites, or profiles",
+        "Account recovery notices, emails, or device alerts",
+        "Written complaint or acknowledgement from your bank or platform",
+    ],
 }
 
 CATEGORY_NEXT_STEPS = {
@@ -60,6 +72,16 @@ CATEGORY_NEXT_STEPS = {
         "Keep the receipt or order confirmation, product or service details, and payment records.",
         "Save your written communications with the seller or service provider and note the steps already taken.",
         "Consider sending a clear written request to the provider and consulting a qualified professional or official consumer-support service.",
+    ],
+    "family_domestic_violence": [
+        "If anyone is in immediate danger, contact emergency services or a local crisis helpline right away.",
+        "Keep copies of messages, photos, medical records, police complaints, and household expense records in a safe place.",
+        "Consider contacting a qualified family lawyer, Protection Officer, or official legal aid service to understand your options.",
+    ],
+    "cybercrime": [
+        "If money was lost or an account was hacked, contact your bank or payment provider immediately and change affected passwords.",
+        "Save screenshots, URLs, usernames, phone numbers, transaction IDs, and message headers before deleting or blocking accounts.",
+        "Consider reporting the incident to the official cybercrime portal or police, and consult a qualified professional or legal aid service.",
     ],
 }
 

@@ -24,6 +24,10 @@ class DatasetValidationTests(unittest.TestCase):
                     "My workplace reduced my wages without explanation.",
                     "The owner ignores repeated repair requests.",
                     "A repair service did not complete the paid work.",
+                    "My spouse threatens me and refuses to pay child maintenance.",
+                    "I am facing domestic violence and family disputes at home.",
+                    "Scammers stole money from my bank account using a phishing OTP.",
+                    "An anonymous account is harassing me and impersonating my identity online.",
                 ],
                 "category": [
                     "employment",
@@ -32,13 +36,17 @@ class DatasetValidationTests(unittest.TestCase):
                     "employment",
                     "rental_property",
                     "consumer",
+                    "family_domestic_violence",
+                    "family_domestic_violence",
+                    "cybercrime",
+                    "cybercrime",
                 ],
             }
         )
 
     def test_accepts_valid_dataset(self) -> None:
         validated = validate_dataset(self.valid_dataset)
-        self.assertEqual(len(validated), 6)
+        self.assertEqual(len(validated), 10)
 
     def test_rejects_missing_values(self) -> None:
         dataset = self.valid_dataset.copy()
@@ -167,6 +175,22 @@ class TrainedModelRegressionTests(unittest.TestCase):
         (
             "The seller has not refunded my money after I returned the defective item.",
             "consumer",
+        ),
+        (
+            "My spouse physically abused me at home and refuses to pay monthly maintenance.",
+            "family_domestic_violence",
+        ),
+        (
+            "My in-laws refuse to return my jewelry after our family dispute and separation.",
+            "family_domestic_violence",
+        ),
+        (
+            "I clicked a phishing link and scammers stole money from my bank account via OTP.",
+            "cybercrime",
+        ),
+        (
+            "Someone created a fake social media profile with my photos and is harassing me online.",
+            "cybercrime",
         ),
     )
 

@@ -28,6 +28,18 @@ const checklistByCategory: Record<string, readonly string[]> = {
     "Written communications with the seller or service provider",
     "Photos or records documenting the product or service issue",
   ],
+  family_domestic_violence: [
+    "Marriage certificate or family relationship proof",
+    "Medical reports, injury records, or hospital bills",
+    "Messages, emails, call logs, or written threats",
+    "Income records, bank statements, or expense receipts",
+  ],
+  cybercrime: [
+    "Bank statements or unauthorized transaction records",
+    "Screenshots of fraudulent messages, websites, or profiles",
+    "Account recovery notices, emails, or device alerts",
+    "Written complaint or acknowledgement from your bank or platform",
+  ],
 };
 
 type DocumentRule = {
@@ -157,6 +169,82 @@ const rulesByCategory: Record<string, Record<string, DocumentRule>> = {
         /\b(?:product complaint|defective|damaged|faulty|not working|service issue)\b/i,
         /\b(?:product|item|service|model|serial number)\b/i,
         /\b(?:reported|issue|damage|description|date|photograph|photo)\b/i,
+      ],
+    },
+  },
+  family_domestic_violence: {
+    "Marriage certificate or family relationship proof": {
+      label: "marriage or family relationship proof",
+      requiredIndicators: [0],
+      indicators: [
+        /\b(?:marriage certificate|marriage registration|certificate of marriage|family certificate|birth certificate|legal heir)\b/i,
+        /\b(?:spouse|husband|wife|bride|groom|married|date of marriage)\b/i,
+        /\b(?:registrar|registration number|certificate number|parents|dependent)\b/i,
+      ],
+    },
+    "Medical reports, injury records, or hospital bills": {
+      label: "medical or injury record",
+      requiredIndicators: [0],
+      indicators: [
+        /\b(?:medical report|injury report|discharge summary|hospital bill|mlc|medico-legal|prescription)\b/i,
+        /\b(?:patient|doctor|physician|hospital|clinic|treatment|diagnosis)\b/i,
+        /\b(?:injury|bruise|fracture|examination|admission date|amount)\b/i,
+      ],
+    },
+    "Messages, emails, call logs, or written threats": {
+      label: "threatening or abusive communication",
+      requiredIndicators: [0, 1],
+      indicators: [
+        /\b(?:message|email|whatsapp|sms|call log|chat|from:|to:|subject:)\b/i,
+        /\b(?:threat|threaten|abuse|harass|domestic|hurt|leave the house|dowry|maintenance)\b/i,
+        /\b(?:date|sent|received|husband|wife|spouse|in-laws|family)\b/i,
+      ],
+    },
+    "Income records, bank statements, or expense receipts": {
+      label: "income, bank, or household expense record",
+      requiredIndicators: [0],
+      indicators: [
+        /\b(?:bank statement|account statement|income tax|itr|salary slip|payslip|expense receipt|school fee|tuition fee)\b/i,
+        /\b(?:opening balance|closing balance|gross income|net pay|amount paid|monthly expense|debit|credit)\b/i,
+        /\b(?:maintenance|household|dependent|child|account number|statement period|date)\b/i,
+      ],
+    },
+  },
+  cybercrime: {
+    "Bank statements or unauthorized transaction records": {
+      label: "bank statement or unauthorized transaction record",
+      requiredIndicators: [0],
+      indicators: [
+        /\b(?:bank statement|account statement|transaction record|transaction alert|upi|imps|neft|rtgs)\b/i,
+        /\b(?:unauthorized|disputed|fraud|debited|debit|transaction id|utr|reference number)\b/i,
+        /\b(?:account number|amount|balance|beneficiary|date|transfer)\b/i,
+      ],
+    },
+    "Screenshots of fraudulent messages, websites, or profiles": {
+      label: "fraudulent message, website, or profile record",
+      requiredIndicators: [0],
+      indicators: [
+        /\b(?:screenshot|phishing|scam|fraudulent|fake profile|fake account|impersonation|morph|blackmail|http|https|url)\b/i,
+        /\b(?:message|sms|email|website|link|social media|profile|username|whatsapp|telegram)\b/i,
+        /\b(?:otp|kyc|qr code|payment|threat|harass|money|account)\b/i,
+      ],
+    },
+    "Account recovery notices, emails, or device alerts": {
+      label: "account security or recovery notice",
+      requiredIndicators: [0],
+      indicators: [
+        /\b(?:password reset|password changed|recovery email|recovery phone|security alert|login alert|suspicious login|new sign-in|two-factor|otp)\b/i,
+        /\b(?:account|email|device|ip address|location|unauthorized access|compromised)\b/i,
+        /\b(?:from:|subject:|date|time|verify|secure your account)\b/i,
+      ],
+    },
+    "Written complaint or acknowledgement from your bank or platform": {
+      label: "cybercrime, bank, or platform complaint acknowledgement",
+      requiredIndicators: [0],
+      indicators: [
+        /\b(?:complaint|acknowledgement|acknowledgment|ticket number|reference number|case id|grievance|fir|ncrp)\b/i,
+        /\b(?:bank|cyber|cybercrime|police|platform|support|portal|fraud department)\b/i,
+        /\b(?:reported|submitted|date|unauthorized|transaction|account|under review)\b/i,
       ],
     },
   },

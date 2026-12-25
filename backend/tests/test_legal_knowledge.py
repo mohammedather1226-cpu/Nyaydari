@@ -36,16 +36,34 @@ class LegalKnowledgeValidationTests(unittest.TestCase):
     def test_validator_accepts_an_empty_array(self) -> None:
         self.assertEqual(validate_legal_knowledge([]), [])
 
-    def test_loads_and_validates_curated_consumer_act_records(self) -> None:
+    def test_loads_and_validates_curated_legal_records(self) -> None:
         records = load_legal_knowledge()
 
-        self.assertEqual(len(records), 5)
+        self.assertEqual(len(records), 14)
         self.assertEqual(validate_legal_knowledge(records), records)
+        consumer_records = [
+            record for record in records if record["categories"] == ["consumer"]
+        ]
+        family_records = [
+            record
+            for record in records
+            if record["categories"] == ["family_domestic_violence"]
+        ]
+        cyber_records = [
+            record for record in records if record["categories"] == ["cybercrime"]
+        ]
         self.assertEqual(
-            {record["section"] for record in records},
+            {record["section"] for record in consumer_records},
             {"2(10)-(11)", "35", "36", "39", "69"},
         )
-        self.assertTrue(all(record["categories"] == ["consumer"] for record in records))
+        self.assertEqual(
+            {record["section"] for record in family_records},
+            {"3", "12", "18", "20", "144"},
+        )
+        self.assertEqual(
+            {record["section"] for record in cyber_records},
+            {"66", "66C", "66D", "78"},
+        )
 
     def test_rejects_missing_required_metadata(self) -> None:
         record = dict(self.valid_record)
